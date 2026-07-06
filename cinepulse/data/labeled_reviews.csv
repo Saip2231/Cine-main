@@ -1,0 +1,401 @@
+snippet,aspect,sentiment,is_code_mixed
+"The interval bang came out of nowhere, but the setup leading to it felt incredibly rushed.",Screenplay,Neutral,False
+"That twist in the climax was brilliant, but the entire first half was a total snooze fest.",Screenplay,Neutral,False
+"The pacing lagged terribly in the second half, making it hard to sit through.",Screenplay,Negative,False
+A complete mess of a story that didn't know whether it wanted to be a thriller or a family drama.,Screenplay,Negative,False
+The writing is so tight that every single scene adds value to the core plot.,Screenplay,Positive,False
+The romantic track completely derailed the pacing of the second half.,Screenplay,Negative,False
+It's an old revenge plot but presented with such fresh narrative beats that it works.,Screenplay,Positive,False
+The comedy track was forced and broke the flow of an otherwise serious thriller.,Screenplay,Negative,False
+An incredibly gripping narrative that doesn't let you check your phone even once.,Screenplay,Positive,True
+The first half is basically just filler scenes until the actual story starts at the pre-climax.,Screenplay,Negative,False
+"They tried to pack in too many subplots, leaving the main conflict completely unresolved.",Screenplay,Negative,False
+"The dialogues during the confrontation scene were well written, but the transition felt abrupt.",Screenplay,Neutral,False
+"Every character arc is neatly tied up by the end, leaving no loose threads.",Screenplay,Positive,False
+The flashback sequence was crucial but dragged on for way too long.,Screenplay,Neutral,False
+"It takes about an hour to establish the basic premise, which tests your patience.",Screenplay,Negative,False
+The cat-and-mouse game in the second half is an absolute masterclass in writing.,Screenplay,Positive,False
+A very predictable storyline with absolutely no surprises in the third act.,Screenplay,Negative,False
+"The world-building is solid, but the actual plot within that world is quite generic.",Screenplay,Neutral,False
+Kept me on the edge of my seat with its relentless pacing and constant twists.,Screenplay,Positive,False
+"The emotional core of the story is strong, though some scenes felt a bit disjointed.",Screenplay,Neutral,False
+They ruined a perfectly good concept with amateurish dialogue and illogical loopholes.,Screenplay,Negative,False
+"The non-linear narrative made it slightly confusing initially, but it paid off brilliantly later.",Screenplay,Positive,False
+"An engaging first half followed by a very standard, by-the-numbers second half.",Screenplay,Neutral,False
+"The writing shines during the emotional scenes, making you genuinely care for the protagonist.",Screenplay,Positive,False
+The transitions between the mass action blocks and the emotional drama were quite jarring.,Screenplay,Neutral,True
+The visionary framing elevated a rather ordinary script into something watchable.,Direction,Positive,False
+The captain of the ship lost complete control over the pacing after the interval.,Direction,Negative,False
+"He played it too safe, relying entirely on the star's image rather than trying something new.",Direction,Neutral,False
+The way the mass elevation scenes were handled shows he knows the pulse of the audience perfectly.,Direction,Positive,True
+"The execution felt very outdated, like watching a movie from fifteen years ago.",Direction,Negative,False
+"Some creative choices in the climax worked, but the overall execution was very inconsistent.",Direction,Neutral,False
+"The visionary storytelling keeps you hooked, extracting the best from every single department.",Direction,Positive,False
+"There's a clear lack of vision, as none of the emotional scenes manage to land correctly.",Direction,Negative,False
+"The filmmaker handled the sensitive topic with maturity, though it bordered on preachy at times.",Direction,Neutral,False
+The staging of the action sequences is simply world-class and sets a new benchmark.,Direction,Positive,False
+He struggled to balance the commercial elements with the gritty tone of the subject matter.,Direction,Negative,False
+"The execution is neat, but it lacks that magical spark to make it a memorable experience.",Direction,Neutral,False
+Masterful execution that transforms a simple premise into an epic cinematic experience.,Direction,Positive,True
+The pacing issues clearly show a lack of experience in handling such a massive scale.,Direction,Negative,False
+"He managed to extract decent output from the debutants, keeping the tone fairly grounded.",Direction,Neutral,False
+"The vision is clear from the very first frame, leading to a highly cohesive cinematic journey.",Direction,Positive,False
+It feels like he just shot whatever was on the paper without adding any creative flair.,Direction,Negative,False
+The way the tension was built up in the pre-climax shows absolute brilliance in execution.,Direction,Positive,False
+The treatment of the core conflict felt very surface-level and lacked any real depth.,Direction,Negative,False
+A very textbook approach to filmmaking that neither offends nor impresses.,Direction,Neutral,False
+He perfectly captured the nativity and raw essence of the rural backdrop.,Direction,Positive,False
+The tonal shifts were so abrupt that it felt like two different people helmed the project.,Direction,Negative,False
+"Shows promise in a few isolated scenes, but the overall product is quite average.",Direction,Neutral,False
+The staging of the hero introduction was absolute goosebumps material.,Direction,Positive,True
+An ambitious attempt that falls flat due to extremely poor execution.,Direction,Negative,False
+Fahadh Faasil’s unhinged screen presence is the only reason this film works.,Performances,Positive,False
+The lead actor looked completely clueless during the emotional breakdown scene.,Performances,Negative,False
+The villain was quite menacing initially but turned into a caricature by the end.,Performances,Neutral,False
+Dhanush carries the entire emotional weight of the movie on his shoulders effortlessly.,Performances,Positive,False
+"The heroine was restricted to just three scenes and a duet, adding zero value.",Performances,Negative,False
+"The supporting cast did a decent job, but nobody really stood out.",Performances,Neutral,False
+Kamal Haasan's subtle micro-expressions in the interrogation scene are a masterclass.,Performances,Positive,False
+The antagonist's dialogue delivery was extremely artificial and completely took me out of the movie.,Performances,Negative,False
+"The comedy actors managed to evoke a few chuckles, though their roles were minimal.",Performances,Neutral,False
+Mohanlal's sheer charisma elevates even the most ordinary dialogue to another level.,Performances,Positive,False
+The child artist was incredibly annoying and ruined several key emotional moments.,Performances,Negative,False
+"The lead pair has decent chemistry, but their characters weren't fleshed out enough.",Performances,Neutral,False
+"Nani's transformation into a rugged, mass character is absolute perfection.",Performances,Positive,True
+The hero's attempt at doing comedy fell completely flat and felt very awkward.,Performances,Negative,False
+The veteran actor delivered exactly what was expected of him in a rather routine role.,Performances,Neutral,False
+Mammootty delivers a chillingly calm act that will stay with you long after the credits roll.,Performances,Positive,False
+The entire cast overacted to the point where it felt like a daily soap opera.,Performances,Negative,False
+The antagonist had a great introduction but was sidelined for most of the second half.,Performances,Neutral,False
+Vijay Sethupathi steals the show with his effortless swagger and unique dialogue delivery.,Performances,Positive,False
+"The lead actress struggled heavily with the lip-sync, which was very distracting.",Performances,Negative,False
+"Both leads were adequate, though they lacked the intensity required for a thriller.",Performances,Neutral,False
+Surya's raw intensity in the courtroom scene is simply phenomenal.,Performances,Positive,False
+"The comedian's timing was completely off, making those scenes unbearable.",Performances,Negative,False
+"The ensemble cast worked well together, even if individual arcs were lacking.",Performances,Neutral,True
+The protagonist's portrayal of grief is so authentic that it leaves a lump in your throat.,Performances,Positive,False
+Anirudh's BGM during the interval block gave me actual goosebumps.,Technical,Positive,True
+The VFX in the climax was laughably bad and completely ruined the immersion.,Technical,Negative,False
+"The cinematography captured the locations beautifully, but the color grading felt a bit washed out.",Technical,Neutral,False
+The sound design during the shootout sequence is some of the best I've ever heard.,Technical,Positive,False
+"The editing is incredibly choppy, making the action scenes impossible to follow.",Technical,Negative,False
+"The production design is decent, adequately recreating the 90s aesthetic without being overly flashy.",Technical,Neutral,False
+Thaman's thumping score perfectly complements the mass elevation moments.,Technical,Positive,True
+The CGI animals looked like they belonged in a PS2 game.,Technical,Negative,False
+"The lighting in the night sequences was a bit too dark, making it hard to see the expressions.",Technical,Neutral,False
+The framing and long takes by the DOP are absolutely stunning to watch.,Technical,Positive,False
+The dubbing was completely out of sync in several crucial scenes.,Technical,Negative,False
+"The background score was okay, but the actual songs acted as speed breakers.",Technical,Neutral,False
+The exquisite costume design perfectly reflects the changing timelines in the story.,Technical,Positive,False
+The makeup for the older version of the character was extremely unconvincing.,Technical,Negative,False
+"The set work was elaborate, though a bit too clean to feel like a real slum.",Technical,Neutral,False
+Sushin Shyam's haunting soundtrack elevates the eerie atmosphere of the entire film.,Technical,Positive,False
+The camera work during the chase sequence was so shaky it gave me a headache.,Technical,Negative,False
+The art direction is passable but doesn't offer anything we haven't seen before.,Technical,Neutral,False
+The crisp editing in the first half keeps the narrative moving at a breakneck speed.,Technical,Positive,False
+"The DI and color correction were all over the place, changing tones between shots.",Technical,Negative,False
+"The visual effects were functional, doing just enough to support the narrative.",Technical,Neutral,False
+"The sound mixing was flawless, balancing the heavy bass with clear dialogue delivery.",Technical,Positive,False
+The green screen work in the song sequences was painfully obvious and distracting.,Technical,Negative,False
+"The camerawork captured the essence of the city well, despite some repetitive angles.",Technical,Neutral,False
+Ravi Varman's visual poetry paints every single frame like a magnificent painting.,Technical,Positive,False
+"The core conflict was established beautifully, but the resolution felt like a complete cop-out.",Screenplay,Negative,False
+I loved how the setup in the first half paid off brilliantly in the climax.,Screenplay,Positive,False
+There is way too much exposition disguised as casual conversation.,Screenplay,Negative,False
+"The twists keep coming at you relentlessly, ensuring there's never a dull moment.",Screenplay,Positive,False
+A classic revenge saga told with just enough modern sensibilities to keep it engaging.,Screenplay,Positive,False
+"The pacing is incredibly uneven, jumping frantically between high stakes and mundane comedy.",Screenplay,Neutral,False
+It tries to deliver a social message but ends up sounding like a two-hour lecture.,Screenplay,Negative,False
+The pre-interval block is a masterclass in building tension and releasing it perfectly.,Screenplay,Positive,False
+It relies far too much on convenient coincidences to move the story forward.,Screenplay,Negative,False
+"The structure is fairly standard for a masala flick, offering nothing out of the ordinary.",Screenplay,Neutral,True
+"The narrative loses all steam in the second half, dragging along to a predictable end.",Screenplay,Negative,False
+Every subplot is intricately woven into the main narrative seamlessly.,Screenplay,Positive,False
+The romance feels completely tacked on and brings the pacing to a grinding halt.,Screenplay,Negative,False
+A decent premise that gets bogged down by unnecessary family drama.,Screenplay,Neutral,False
+"The writing is sharp, witty, and perfectly captures the flavor of the region.",Screenplay,Positive,False
+It takes a very long time to get to the actual point of the movie.,Screenplay,Negative,False
+"The climax twist was decent, though the journey getting there was fairly unremarkable.",Screenplay,Neutral,True
+A deeply emotional story that occasionally gets lost in its own complexity.,Screenplay,Neutral,False
+The interval twist is one of the best I've seen in recent times.,Screenplay,Positive,False
+The story meanders a lot before finally deciding what it wants to be in the final act.,Screenplay,Neutral,False
+Full of plot holes and illogical leaps that ask you to completely switch off your brain.,Screenplay,Negative,False
+"The narrative flows beautifully, never losing sight of the core emotional arc.",Screenplay,Positive,False
+A very formulaic approach that manages to entertain solely because of the star power.,Screenplay,Neutral,False
+The buildup to the villain's introduction is written with incredible attention to detail.,Screenplay,Positive,False
+"The climax felt very rushed, leaving too many questions unanswered.",Screenplay,Negative,False
+"The execution is razor-sharp, making even the quiet moments feel incredibly tense.",Direction,Positive,False
+The filmmaker clearly lost track of the movie's tone halfway through.,Direction,Negative,False
+"It's a solid directorial effort, though heavily inspired by 80s Hollywood actioners.",Direction,Neutral,False
+"He extracts raw, visceral performances from the entire cast, anchoring the film beautifully.",Direction,Positive,False
+The staging of the final confrontation lacked any real punch or emotional weight.,Direction,Negative,False
+"A competent job overall, but it lacks the auteur's signature style.",Direction,Neutral,True
+The mass moments are handled with such finesse that the theater erupted in cheers.,Direction,Positive,True
+It feels like a TV serial rather than a feature film due to the uninspired execution.,Direction,Negative,False
+He manages to balance the hero elevation with a grounded emotional core effectively.,Direction,Positive,False
+"The treatment is very generic, doing barely enough to keep the audience awake.",Direction,Negative,False
+"While the ambition is clear, the execution struggles to match the grand scale.",Direction,Neutral,False
+A visionary approach that transforms a simple revenge story into a visual spectacle.,Direction,Positive,False
+He relies entirely on jump scares rather than building genuine atmospheric dread.,Direction,Negative,False
+"The narrative is steered competently, though it doesn't take any bold risks.",Direction,Neutral,False
+The way the interval block was staged is sheer cinematic brilliance.,Direction,Positive,False
+The transition between comedy and tragedy is handled very poorly.,Direction,Negative,False
+"A decent debut that shows promise, even if the final product is a bit rough around the edges.",Direction,Neutral,False
+"He brings a fresh, neo-noir sensibility to the traditional gangster genre.",Direction,Positive,False
+"The pacing issues are glaringly obvious, making the two-hour runtime feel like four.",Direction,Negative,False
+The handling of the sensitive climax was mature and grounded.,Direction,Neutral,False
+The shot composition during the action sequences shows complete mastery over the craft.,Direction,Positive,False
+It feels like the captain of the ship just let the actors do whatever they wanted on set.,Direction,Negative,False
+He managed to capture the rustic charm of the village quite authentically.,Direction,Neutral,False
+An absolute masterclass in building and sustaining unbearable tension.,Direction,Positive,False
+The execution is so chaotic that it's hard to tell what's even happening on screen.,Direction,Negative,False
+Prabhas's sheer screen presence in the climax is enough to give you goosebumps.,Performances,Positive,True
+The lead actress was heavily underutilized and treated as mere eye candy.,Performances,Negative,False
+The villain gave a decent performance but was let down by weak characterization.,Performances,Neutral,False
+Sai Pallavi completely steals the show with her incredibly natural and effortless acting.,Performances,Positive,False
+The protagonist's wooden expressions completely ruined the emotional weight of the climax.,Performances,Negative,False
+A very standard performance from the hero that we've seen a dozen times before.,Performances,Neutral,False
+Dulquer delivers a charming and nuanced act that holds the entire film together.,Performances,Positive,False
+The supporting cast's exaggerated acting made the serious scenes feel comical.,Performances,Negative,False
+"The comedian provided some much-needed relief, though his role felt disconnected.",Performances,Neutral,False
+Jr NTR brings a volcanic energy to the screen that is simply impossible to ignore.,Performances,Positive,False
+The antagonist's dialogue delivery was extremely monotonous and boring.,Performances,Negative,False
+"Both leads are fine, but they completely lack the chemistry needed for a romantic drama.",Performances,Neutral,False
+Allu Arjun's transformation and body language are absolutely phenomenal.,Performances,Positive,False
+The child actor's forced cuteness was incredibly grating and unnecessary.,Performances,Negative,False
+A dependable performance from the veteran actor in a rather forgettable role.,Performances,Neutral,False
+Trisha anchors the movie with a deeply moving and resilient portrayal.,Performances,Positive,False
+The hero struggles immensely during the heavy emotional breakdowns.,Performances,Negative,False
+"The ensemble cast does a fair job, even if none of them get a standout moment.",Performances,Neutral,False
+Ram Charan's silent intensity speaks volumes more than any dialogue could.,Performances,Positive,False
+The main villain was terribly miscast and lacked any real threatening aura.,Performances,Negative,False
+The actress playing the mother did well with the limited screen time she was given.,Performances,Neutral,False
+Fahadh's ability to convey madness through just his eyes is terrifyingly brilliant.,Performances,Positive,False
+The lead actor's fake accent was highly distracting and broke the immersion.,Performances,Negative,False
+A competent performance that gets the job done without being particularly memorable.,Performances,Neutral,False
+Samantha's high-octane action sequences are executed with absolute perfection.,Performances,Positive,False
+Thaman's roaring background score elevated the mass scenes to a whole new level.,Technical,Positive,True
+The CGI in the climax fight looked completely unpolished and cheap.,Technical,Negative,False
+"The cinematography is decent, capturing the neon-lit city streets adequately.",Technical,Neutral,False
+The sheer brilliance of the sound design immerses you completely into the forest setting.,Technical,Positive,False
+"The editing is disastrous, with random cuts making the narrative impossible to follow.",Technical,Negative,False
+The production design works well to create a believable middle-class household.,Technical,Neutral,False
+Santhosh Narayanan's quirky and unique score is the soul of this film.,Technical,Positive,False
+The DI work was so saturated that it actively hurt my eyes during the day sequences.,Technical,Negative,False
+"The makeup and prosthetics were passable, though a bit obvious in close-ups.",Technical,Neutral,False
+The single-take action sequence before the interval is a breathtaking cinematic achievement.,Technical,Positive,False
+The lip-sync issues in the dubbed version were incredibly jarring.,Technical,Negative,False
+"The songs are okay, but they feel like unnecessary speed breakers in a thriller.",Technical,Neutral,False
+The grand sets and majestic costumes transport you instantly to the Chola era.,Technical,Positive,False
+The shaky cam approach during the fights just made the action look messy.,Technical,Negative,False
+The visual effects are functional and don't distract too much from the story.,Technical,Neutral,False
+The lighting in the interrogation scene creates a beautifully tense and claustrophobic mood.,Technical,Positive,False
+"The background score was obnoxiously loud, drowning out the actual dialogues.",Technical,Negative,False
+"The art direction is mostly accurate to the 80s period, with a few minor anachronisms.",Technical,Neutral,False
+The razor-sharp editing keeps the tension taut for the entire second half.,Technical,Positive,False
+"The color grading was incredibly inconsistent, jumping between warm and cool tones randomly.",Technical,Negative,False
+The camera work relies a bit too heavily on drone shots for scene transitions.,Technical,Neutral,False
+Anirudh's thumping title track guarantees pure theatre euphoria.,Technical,Positive,False
+The poor sound mixing made it impossible to understand what the actors were whispering.,Technical,Negative,False
+"The set design for the villain's lair was appropriately dark, if a bit cliché.",Technical,Neutral,False
+The breathtaking visuals of the snowy mountains are captured with absolute poetic grace.,Technical,Positive,False
+The central mystery is so poorly constructed that I guessed the killer in the first five minutes.,Screenplay,Negative,False
+A brilliant adaptation that stays true to the source material while adding its own unique twists.,Screenplay,Positive,False
+It feels like a collection of disjointed scenes loosely tied together by an overarching theme.,Screenplay,Neutral,False
+"The final act is a masterstroke in writing, seamlessly tying up a dozen different subplots.",Screenplay,Positive,False
+"Too much time is spent on world-building, leaving very little room for actual plot progression.",Screenplay,Negative,False
+A highly conventional script that relies entirely on nostalgia rather than bringing anything new.,Screenplay,Neutral,False
+"The dialogue is punchy and natural, perfectly reflecting the distinct dialect of the region.",Screenplay,Positive,False
+The mandatory item song placement completely ruins the intense buildup before the climax.,Screenplay,Negative,False
+"It’s a slow burn that requires a lot of patience, but the payoff is ultimately quite satisfying.",Screenplay,Neutral,False
+"Every character has a clear motivation, making the conflicts feel grounded and realistic.",Screenplay,Positive,False
+"The second half is an absolute mess, completely abandoning the logic established earlier.",Screenplay,Negative,False
+A very basic revenge drama that we've all seen a hundred times since the 90s.,Screenplay,Neutral,False
+The political subtext is woven beautifully into the narrative without feeling preachy.,Screenplay,Positive,False
+The forced comedy track is not only unfunny but also deeply offensive and unnecessary.,Screenplay,Negative,False
+It starts off as a psychological thriller before abruptly turning into a run-of-the-mill action flick.,Screenplay,Neutral,False
+The emotional stakes are set so high right from the beginning that you are instantly hooked.,Screenplay,Positive,False
+The protagonist's sudden change of heart is entirely unearned and feels completely random.,Screenplay,Negative,False
+A functional script that does just enough to serve as a launchpad for the debutant actor.,Screenplay,Neutral,False
+The non-linear storytelling is handled so well that it never becomes confusing or tedious.,Screenplay,Positive,False
+They stretched a 20-minute short film concept into a grueling two-and-a-half-hour movie.,Screenplay,Negative,False
+"The narrative pacing is inconsistent, but the strong character arcs keep you invested.",Screenplay,Neutral,False
+The pre-climax revelation completely blew my mind and recontextualized the entire film.,Screenplay,Positive,False
+A convoluted mess of a plot that tries too hard to outsmart the audience.,Screenplay,Negative,False
+"The core idea is very interesting, though the execution on paper could have been much tighter.",Screenplay,Neutral,False
+"Every single dialogue is written like a punchline, making the whole thing feel incredibly unnatural.",Screenplay,Negative,False
+The way the mythology is blended into a modern-day setting is absolutely genius.,Screenplay,Positive,False
+The romantic subplot is decent but ultimately adds nothing of value to the main conflict.,Screenplay,Neutral,False
+A beautifully layered narrative that demands multiple viewings to catch all the subtle details.,Screenplay,Positive,False
+"The conflict resolution was way too convenient, making the villains look incredibly incompetent.",Screenplay,Negative,False
+"It’s a breezy, lighthearted watch with a story that doesn't demand too much of your brain.",Screenplay,Neutral,False
+The writing during the courtroom scenes is incredibly sharp and keeps you on the edge of your seat.,Screenplay,Positive,False
+The backstory for the antagonist was entirely unnecessary and severely slowed down the movie.,Screenplay,Negative,False
+A very standard template story that relies solely on the charisma of the leading man.,Screenplay,Neutral,False
+The interplay between the two leads is written with so much warmth and authenticity.,Screenplay,Positive,False
+The narrative relies heavily on cheap shocks and gore rather than actual suspense.,Screenplay,Negative,False
+It’s a functional popcorn entertainer with a script that knows exactly what it wants to be.,Screenplay,Neutral,False
+The integration of historical events into the fictional storyline is done with remarkable finesse.,Screenplay,Positive,False
+The endless barrage of sermons in the second half makes it feel like an extended PSA.,Screenplay,Negative,False
+The pacing issues in the first hour are somewhat salvaged by a reasonably engaging climax.,Screenplay,Neutral,False
+A masterfully crafted thriller that respects the audience's intelligence from start to finish.,Screenplay,Positive,False
+"The ending was incredibly ambiguous, but not in a way that feels satisfying or earned.",Screenplay,Negative,False
+A somewhat predictable underdog story that still manages to hit all the right emotional beats.,Screenplay,Neutral,False
+The witty banter between the friends is the absolute highlight of the writing.,Screenplay,Positive,False
+The plot armor on the hero is so ridiculous that it completely kills any sense of danger.,Screenplay,Negative,False
+A very average family drama that borrows heavily from classic 80s Telugu cinema.,Screenplay,Neutral,False
+The way the tension slowly escalates towards the interval bang is incredibly well written.,Screenplay,Positive,False
+The script tries to juggle five different genres and ends up failing miserably at all of them.,Screenplay,Negative,False
+"The setup is a bit slow, but the world-building is solid enough to keep you interested.",Screenplay,Neutral,False
+An incredibly moving story that beautifully captures the essence of rural life.,Screenplay,Positive,False
+The logical loopholes are so massive you could drive a truck through them.,Screenplay,Negative,False
+He stages the action blocks with an unparalleled sense of scale and visceral energy.,Direction,Positive,False
+The tonal shifts are handled so clumsily that it completely takes you out of the experience.,Direction,Negative,False
+"A decent attempt at a neo-noir thriller, though it borrows heavily from Korean cinema.",Direction,Neutral,False
+The visionary filmmaker paints every single frame with meticulous attention to detail.,Direction,Positive,False
+He completely failed to extract convincing performances from the secondary cast.,Direction,Negative,False
+"The execution is quite standard, offering exactly what you would expect from a commercial potboiler.",Direction,Neutral,False
+The way he builds up the hero's introduction scene is pure theatrical magic.,Direction,Positive,False
+"The pacing is incredibly sluggish, making the emotional scenes feel like an absolute chore.",Direction,Negative,False
+He manages to hold the film together despite a very weak script in the second half.,Direction,Neutral,False
+An absolute masterclass in staging and shot composition that elevates the entire movie.,Direction,Positive,False
+The reliance on outdated tropes shows a complete lack of evolution in his filmmaking style.,Direction,Negative,False
+"A competent, if uninspired, directorial effort that gets the job done without taking risks.",Direction,Neutral,False
+He navigates the complex non-linear narrative with surprising clarity and confidence.,Direction,Positive,False
+The execution of the emotional scenes is incredibly melodramatic and soap-opera-esque.,Direction,Negative,False
+"He captures the chaotic energy of the city well, though the narrative focus sometimes wavers.",Direction,Neutral,False
+"The handling of the sensitive climax was mature, grounded, and deeply respectful.",Direction,Positive,False
+"He clearly struggled with the massive scale of the project, resulting in a very disjointed film.",Direction,Negative,False
+A safe directorial debut that relies mostly on the established formula of the genre.,Direction,Neutral,False
+The continuous single-take sequence in the climax is a breathtaking directorial achievement.,Direction,Positive,False
+The attempt at black comedy falls completely flat due to poor timing and execution.,Direction,Negative,False
+He balances the mass elevation scenes and the family drama quite effectively.,Direction,Neutral,True
+The visionary world-building completely transports you into a different era.,Direction,Positive,False
+He ruined a perfectly good premise with unnecessary commercial compromises.,Direction,Negative,False
+A fairly straightforward execution that doesn't attempt to reinvent the wheel.,Direction,Neutral,False
+The tension he builds in the confined spaces is absolutely suffocating and brilliant.,Direction,Positive,False
+The transition from the romantic track to the thriller portion is jarringly abrupt.,Direction,Negative,False
+"He gets the aesthetics right, but the emotional core of the film feels somewhat hollow.",Direction,Neutral,False
+"A triumphant return to form for the veteran filmmaker, showcasing his unparalleled craft.",Direction,Positive,False
+"The execution feels incredibly rushed, as if they had to wrap up the shoot in a week.",Direction,Negative,False
+"He managed to recreate the 90s vibe perfectly, even if the storytelling is a bit dated.",Direction,Neutral,False
+The way he frames the protagonist's descent into madness is visually poetic.,Direction,Positive,False
+The use of excessive slow-motion in every single action scene became extremely tedious.,Direction,Negative,False
+A passable thriller that could have been much better with tighter directorial control.,Direction,Neutral,False
+He extracts the absolute best out of every technical department to create a visual feast.,Direction,Positive,False
+The attempt to recreate the magic of his previous blockbuster feels incredibly forced.,Direction,Negative,False
+"He handles the ensemble cast decently, giving everyone just enough screen time.",Direction,Neutral,False
+The raw and rustic approach to the subject matter makes it a highly immersive experience.,Direction,Positive,False
+"The comedic timing is completely off, ruining what could have been hilarious situations.",Direction,Negative,False
+A very middle-of-the-road execution that neither offends nor leaves a lasting impact.,Direction,Neutral,False
+The staging of the interval block is one of the most thrilling cinematic moments of the year.,Direction,Positive,False
+"He completely drops the ball in the third act, turning a smart thriller into a mindless slugfest.",Direction,Negative,False
+"The execution is neat and tidy, perfect for a casual weekend watch.",Direction,Neutral,False
+His ability to convey complex emotions through simple visual cues is simply extraordinary.,Direction,Positive,False
+The over-reliance on the background score to create tension shows a lack of directorial skill.,Direction,Negative,False
+He manages to keep the tone somewhat consistent despite the genre-hopping script.,Direction,Neutral,False
+The world-building is so immersive that you can almost smell the dust of the village.,Direction,Positive,False
+The execution of the crucial twist was so flat that it barely registered a reaction.,Direction,Negative,False
+"A fairly generic approach to a sports drama, hitting all the predictable beats.",Direction,Neutral,False
+He proves once again why he is the absolute master of the commercial mass entertainer.,Direction,Positive,True
+The handling of the sensitive historical subject was surprisingly tone-deaf and crass.,Direction,Negative,False
+His subtle micro-expressions convey a thousand words of pain without a single dialogue.,Performances,Positive,False
+The lead actress was completely miscast and struggled heavily with the complex dialogue.,Performances,Negative,False
+A very standard action-hero performance that requires mostly just flexing and frowning.,Performances,Neutral,False
+"She completely disappears into the role, delivering a career-defining act of sheer brilliance.",Performances,Positive,False
+The antagonist's over-the-top acting turned a terrifying character into a complete cartoon.,Performances,Negative,False
+"The supporting cast provides adequate support, though none of them leave a lasting impression.",Performances,Neutral,False
+His effortless swagger and comic timing carry the entire first half on his shoulders.,Performances,Positive,False
+The child actor's line delivery was incredibly wooden and broke the immersion completely.,Performances,Negative,False
+"A very subdued performance from the veteran, playing a mentor figure we've seen before.",Performances,Neutral,False
+The raw intensity he brings to the climax confrontation is absolutely spellbinding.,Performances,Positive,False
+Her attempt at playing a fierce cop felt incredibly forced and unnatural.,Performances,Negative,False
+"The chemistry between the lead pair is decent, though a bit lacking in the emotional scenes.",Performances,Neutral,False
+He completely sheds his superstar image to deliver a breathtakingly grounded act.,Performances,Positive,False
+The comedy track was ruined entirely by the comedian's loud and obnoxious acting.,Performances,Negative,False
+"A reliable performance from the character actor, delivering exactly what the script demanded.",Performances,Neutral,False
+Her portrayal of a grieving mother is so hauntingly real that it leaves you in tears.,Performances,Positive,False
+The villain's fake accent was so distracting it was hard to take him seriously.,Performances,Negative,False
+"The ensemble cast works reasonably well together, creating a believable family dynamic.",Performances,Neutral,False
+He delivers the lengthy monologues with such fiery passion that the theater erupted.,Performances,Positive,False
+The protagonist's lack of varied expressions made the emotional journey feel very flat.,Performances,Negative,False
+"The heroine's friend character was a walking cliché, though she played it adequately.",Performances,Neutral,False
+His flawless dialogue delivery in the local dialect adds so much authenticity to the film.,Performances,Positive,False
+"The entire cast seemed completely disinterested, sleepwalking through the second half.",Performances,Negative,False
+A fairly one-note performance that works well enough for a straightforward action thriller.,Performances,Neutral,False
+"She completely dominates every single scene she is in, overshadowing even the main lead.",Performances,Positive,False
+The actor playing the sidekick was incredibly annoying and tried too hard to be funny.,Performances,Negative,False
+"The antagonist had a menacing presence, but his role was severely underwritten.",Performances,Neutral,False
+"His transformation, both physically and emotionally, is a testament to his immense dedication.",Performances,Positive,False
+"Her lip-sync was completely off in the emotional scenes, making them unintentionally hilarious.",Performances,Negative,False
+The veteran actress brought a lot of dignity to a very poorly written mother character.,Performances,Neutral,False
+He handles the complex layered character with the maturity of a seasoned veteran.,Performances,Positive,False
+The hero's attempt at an intense breakdown scene was painfully cringe-worthy to watch.,Performances,Negative,False
+"The romantic pair looks good together on screen, even if their acting is just passable.",Performances,Neutral,False
+His chilling portrayal of a psychopath will give you genuine nightmares.,Performances,Positive,False
+The supporting cast's exaggerated reactions to the comedy scenes were highly irritating.,Performances,Negative,False
+"A very routine performance from the star, coasting purely on his immense fan following.",Performances,Neutral,False
+She brings so much vulnerability and strength to a character that could have easily been a prop.,Performances,Positive,False
+"The main villain was as threatening as a wet noodle, completely lacking any screen presence.",Performances,Negative,False
+The child artists were cute and did an okay job with the limited material given to them.,Performances,Neutral,False
+His flawless comic timing saves the film from becoming a complete disaster.,Performances,Positive,False
+The entire ensemble resorted to loud shouting instead of actual acting during the climax.,Performances,Negative,False
+A very restrained performance that fits perfectly with the moody tone of the film.,Performances,Neutral,False
+He conveys sheer terror through his eyes so perfectly that it makes your own heart race.,Performances,Positive,False
+"Her performance in the songs was great, but her dramatic acting was severely lacking.",Performances,Negative,False
+The comedian manages to evoke a few laughs in an otherwise serious film.,Performances,Neutral,False
+His unmatched charisma elevates even the most generic elevation dialogue into pure mass.,Performances,Positive,True
+The lead actor looked visibly bored throughout the entire runtime of the movie.,Performances,Negative,False
+A decent debut performance that shows a lot of promise for future projects.,Performances,Neutral,False
+She balances the innocence and the underlying trauma of the character with sheer perfection.,Performances,Positive,False
+The antagonist's henchmen were terribly cast and couldn't even throw a convincing punch.,Performances,Negative,False
+The pulsating background score during the chase sequence is an absolute adrenaline rush.,Technical,Positive,False
+The visual effects in the climax were so shoddy they looked like an early 2000s video game.,Technical,Negative,False
+"The cinematography captures the rural landscapes decently, though the lighting is a bit flat.",Technical,Neutral,False
+The impeccable sound design makes you feel every single punch and gunshot in your bones.,Technical,Positive,False
+"The editing is incredibly jarring, cutting away from scenes before they even fully register.",Technical,Negative,False
+The production design adequately recreates the 80s era without feeling too gimmicky.,Technical,Neutral,False
+The hauntingly beautiful soundtrack elevates the emotional weight of the tragedy perfectly.,Technical,Positive,False
+"The color grading was heavily desaturated, making the whole film look incredibly muddy.",Technical,Negative,False
+"The makeup and prosthetics are passable, doing just enough to show the aging process.",Technical,Neutral,False
+The breathtaking drone shots capture the sheer massive scale of the ancient kingdom brilliantly.,Technical,Positive,False
+The dubbing for the villain was completely mismatched and ruined his menacing aura.,Technical,Negative,False
+"The background score is functional, but it relies too much on generic heavy metal riffs.",Technical,Neutral,False
+The intricate set designs for the temple sequences are a monumental achievement in art direction.,Technical,Positive,True
+The shaky cam during the hand-to-hand combat made it impossible to follow the choreography.,Technical,Negative,False
+"The visual effects are mostly unnoticeable, which is exactly how they should be in a drama.",Technical,Neutral,False
+The crisp and sharp editing in the first half ensures the narrative moves at a breakneck speed.,Technical,Positive,False
+The terrible sound mixing drowned out the crucial dialogues during the rain sequence.,Technical,Negative,False
+"The costume design is fairly accurate to the time period, with a few modern liberties taken.",Technical,Neutral,False
+"The neon-drenched cinematography gives the film a highly stylized, international neo-noir feel.",Technical,Positive,False
+The CGI blood splatters looked incredibly fake and completely took me out of the action.,Technical,Negative,False
+"The background music is okay, but the placement of the item song was completely random.",Technical,Neutral,False
+The atmospheric lighting in the horror segments is absolutely brilliant and terrifying.,Technical,Positive,False
+The DI work was so inconsistent that the hero's shirt color changed in the same scene.,Technical,Negative,False
+"The art direction is decent, though the hero's house looked a bit too clean to be realistic.",Technical,Neutral,False
+The thumping BGM during the hero's entry is guaranteed to tear down the theater speakers.,Technical,Positive,True
+The excessive use of slow-motion was basically a cheap trick to pad the runtime.,Technical,Negative,False
+"The action choreography is decent, but nothing we haven't seen in a dozen other movies.",Technical,Neutral,False
+The seamless blend of practical effects and CGI in the creature design is highly commendable.,Technical,Positive,False
+The framing was often so tight that you couldn't appreciate the massive scale of the sets.,Technical,Negative,False
+"The soundtrack features a couple of catchy tunes, though they don't really drive the plot.",Technical,Neutral,False
+The masterful sound mixing balances the chaotic explosions with crisp dialogue perfectly.,Technical,Positive,False
+The green screen behind the actors during the driving scenes was laughably obvious.,Technical,Negative,False
+"The camerawork is standard commercial fare, relying heavily on hero-worshipping angles.",Technical,Neutral,False
+The meticulous period-accurate costume design adds immense value to the world-building.,Technical,Positive,False
+"The editing completely ruined the pacing, making a two-hour film feel like an eternity.",Technical,Negative,False
+"The visual tone is suitably dark, but sometimes it was literally too dark to see anything.",Technical,Neutral,False
+The soul-stirring melodies perfectly complement the tragic romance at the core of the film.,Technical,Positive,False
+The heavy use of lens flares in every single outdoor shot was extremely distracting.,Technical,Negative,False
+"The production values are high, but the aesthetic feels very derived from recent blockbusters.",Technical,Neutral,False
+The breathtaking underwater cinematography is an absolute visual treat on the big screen.,Technical,Positive,False
+The sync sound was recorded so poorly that you can hear the wind hitting the mic constantly.,Technical,Negative,False
+The stunt choreography is functional but lacks the raw grit required for a realistic thriller.,Technical,Neutral,False
+The razor-sharp cuts during the interrogation sequence amplify the tension tenfold.,Technical,Positive,False
+The de-aging VFX used on the veteran actor looked incredibly creepy and unnatural.,Technical,Negative,False
+"The set pieces are grand, even if they sometimes feel a bit disconnected from the story.",Technical,Neutral,False
+The sweeping wide shots beautifully capture the stark emptiness of the desert landscape.,Technical,Positive,False
+"The background score was incredibly repetitive, reusing the same two tracks endlessly.",Technical,Negative,False
+"The lighting choices are a bit safe, lacking the dramatic flair needed for a crime saga.",Technical,Neutral,False
+The incredible practical effects in the climax prove that CGI isn't always the answer.,Technical,Positive,False
+The day-for-night shooting was handled so poorly that it looked like a cloudy afternoon.,Technical,Negative,False

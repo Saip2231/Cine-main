@@ -113,3 +113,5 @@ dist
 dist
 dist-ssr
 *.local
+*.safetensors
+cinepulse/models/

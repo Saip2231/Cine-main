@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinepulse Preferences</title>
+    <!-- Using Tailwind CSS for quick, clean styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen flex items-center justify-center p-4">
+
+    <div class="bg-gray-800 p-8 rounded-xl shadow-2xl w-full max-w-lg border border-gray-700">
+        <h1 class="text-3xl font-bold mb-2 text-teal-400">Tune Your Tastes</h1>
+        <p class="text-gray-400 mb-8 text-sm">Adjust the 5 axes below to fine-tune your movie recommendations.</p>
+
+        <form id="preferences-form" class="space-y-6">
+            
+            <!-- Axis 1: Story vs Stardom -->
+            <div>
+                <div class="flex justify-between mb-1">
+                    <label class="text-sm font-medium text-gray-300">Story</label>
+                    <span class="text-sm font-bold text-teal-400" id="val-story">5</span>
+                    <label class="text-sm font-medium text-gray-300">Stardom</label>
+                </div>
+                <input type="range" min="0" max="10" value="5" class="w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer accent-teal-500" 
+                       oninput="document.getElementById('val-story').innerText = this.value">
+            </div>
+
+            <!-- Axis 2: Pacing -->
+            <div>
+                <div class="flex justify-between mb-1">
+                    <label class="text-sm font-medium text-gray-300">Slow Burn</label>
+                    <span class="text-sm font-bold text-teal-400" id="val-pacing">5</span>
+                    <label class="text-sm font-medium text-gray-300">Fast Paced</label>
+                </div>
+                <input type="range" min="0" max="10" value="5" class="w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer accent-teal-500"
+                       oninput="document.getElementById('val-pacing').innerText = this.value">
+            </div>
+
+            <!-- Axis 3: Tone -->
+            <div>
+                <div class="flex justify-between mb-1">
+                    <label class="text-sm font-medium text-gray-300">Dark/Gritty</label>
+                    <span class="text-sm font-bold text-teal-400" id="val-tone">5</span>
+                    <label class="text-sm font-medium text-gray-300">Light/Fun</label>
+                </div>
+                <input type="range" min="0" max="10" value="5" class="w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer accent-teal-500"
+                       oninput="document.getElementById('val-tone').innerText = this.value">
+            </div>
+
+            <!-- Axis 4: Recency Bias -->
+            <div>
+                <div class="flex justify-between mb-1">
+                    <label class="text-sm font-medium text-gray-300">Classic</label>
+                    <span class="text-sm font-bold text-teal-400" id="val-recency">5</span>
+                    <label class="text-sm font-medium text-gray-300">Brand New</label>
+                </div>
+                <input type="range" min="0" max="10" value="5" class="w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer accent-teal-500"
+                       oninput="document.getElementById('val-recency').innerText = this.value">
+            </div>
+
+            <!-- Axis 5: Director Loyalty -->
+            <div>
+                <div class="flex justify-between mb-1">
+                    <label class="text-sm font-medium text-gray-300">Don't Care</label>
+                    <span class="text-sm font-bold text-teal-400" id="val-director">5</span>
+                    <label class="text-sm font-medium text-gray-300">Must Match</label>
+                </div>
+                <input type="range" min="0" max="10" value="5" class="w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer accent-teal-500"
+                       oninput="document.getElementById('val-director').innerText = this.value">
+            </div>
+
+            <button type="button" class="w-full mt-4 bg-teal-500 hover:bg-teal-600 text-white font-bold py-3 px-4 rounded-lg transition duration-200">
+                Save Preferences
+            </button>
+        </form>
+    </div>
+
+</body>
+</html>
