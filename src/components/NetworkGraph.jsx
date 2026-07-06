@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import * as d3 from 'd3';
 import { gsap } from 'gsap';
 
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://cinepulse-80ty.onrender.com";
 
 export default function NetworkGraph() {
   const containerRef = useRef(null);

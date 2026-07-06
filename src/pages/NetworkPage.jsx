@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Network, ChevronDown } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import NetworkGraph from '../components/NetworkGraph';
-fetch('http://127.0.0.1:8000/films')
+fetch('https://cinepulse-80ty.onrender.com/films')
 import { Magnetic } from '../App';
 
 export default function NetworkPage() {

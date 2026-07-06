@@ -167,7 +167,7 @@ export default function FullCanvas() {
   useEffect(() => {
     if (expandedMovie?.id) {
       setAiSummary("Generating AI insights...");
-      fetch(`http://127.0.0.1:8000/films/${expandedMovie.id}/summary?user_id=1`)
+      fetch(`https://cinepulse-80ty.onrender.com/films/${expandedMovie.id}/summary?user_id=1`)
         .then(res => res.json())
         .then(data => setAiSummary(data.cinematic_summary || "Insights unavailable."))
         .catch(err => setAiSummary("Failed to fetch insights."));

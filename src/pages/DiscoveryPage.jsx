@@ -4,7 +4,7 @@ import { gsap } from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { Disc3, Search, User } from 'lucide-react';
 import HorizontalGallery from '../components/HorizontalGallery';
-fetch('http://127.0.0.1:8000/films')
+fetch('https://cinepulse-80ty.onrender.com/films')
 import { getStoredProfile, getAvatarUrl } from '../lib/ghostProfile';
 
 const perfectMatches = [...MOVIES].sort((a, b) => b.matchScore - a.matchScore).slice(0, 12);

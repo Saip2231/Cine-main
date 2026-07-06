@@ -1,7 +1,7 @@
 import { clsx } from 'clsx';
 import { twMerge } from 'tailwind-merge';
 
-export const API_BASE_URL = "http://127.0.0.1:8000";
+export const API_BASE_URL = "https://cinepulse-80ty.onrender.com";
 
 export function cn(...inputs) {
   return twMerge(clsx(inputs));
