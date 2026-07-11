@@ -11,7 +11,7 @@ gsap.registerPlugin();
 // ─── Floating Top Nav (Minimalist Canvas Header) ─────────────────────────────
 function TopHeader({ active, setPage, userName, resetProfile }) {
   return (
-    <header className="fixed top-0 inset-x-0 z-50 h-24 flex items-center justify-between px-8 lg:px-16 pointer-events-auto mix-blend-exclusion">
+    <header className="fixed top-0 inset-x-0 z-50 h-24 flex items-center justify-between px-4 md:px-8 lg:px-16 pointer-events-auto mix-blend-exclusion">
       <div className="flex items-center gap-3 cursor-pointer text-[#F9F9F9]">
         <Disc3 size={24} className="text-[#D4AF37]" strokeWidth={2} />
         <span className="font-display font-medium text-xl tracking-tighter">
@@ -19,7 +19,7 @@ function TopHeader({ active, setPage, userName, resetProfile }) {
         </span>
       </div>
 
-      <nav className="flex items-center gap-16 font-display text-[10px] tracking-[0.2em] uppercase font-semibold text-[#F9F9F9]/50">
+      <nav className="hidden md:flex items-center gap-16 font-display text-[10px] tracking-[0.2em] uppercase font-semibold text-[#F9F9F9]/50">
         {['Gallery', 'Lineage', 'Archive'].map((lbl) => {
           const id = lbl.toLowerCase();
           const isActive = active === id;
@@ -41,7 +41,7 @@ function TopHeader({ active, setPage, userName, resetProfile }) {
 
       {userName && (
         <div className="flex items-center gap-6">
-          <div className="flex flex-col items-end">
+          <div className="hidden sm:flex flex-col items-end">
             <span className="font-display text-[8px] tracking-widest uppercase text-[#F9F9F9]/40">Profile</span>
             <span className="font-display text-xs tracking-wider uppercase text-[#D4AF37] font-semibold">{userName}</span>
           </div>

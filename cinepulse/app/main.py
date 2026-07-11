@@ -353,7 +353,10 @@ def get_all_films():
             'id': match_id,
             'title': meta.get('title', "Unknown Title"),
             'genres': get_safe_genres(meta),
-            'poster': full_poster
+            'poster': full_poster,
+            'language': meta.get('language', ''),          # ISO 639-1 code, e.g. "ta", "te", "kn", "ml"
+            'vote_average': meta.get('vote_average', 0.0), # For secondary sort
+            'popularity': meta.get('popularity', 0.0),     # For secondary sort
         })
     return catalog
 

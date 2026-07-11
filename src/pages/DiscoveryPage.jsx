@@ -24,7 +24,7 @@ function Header({ profile }) {
     : null;
 
   return (
-    <header className="sticky top-0 z-40 px-12 py-6 flex items-center justify-between bg-background/90 backdrop-blur-xl border-b border-border">
+    <header className="sticky top-0 z-40 px-4 md:px-12 py-4 md:py-6 flex items-center justify-between bg-background/90 backdrop-blur-xl border-b border-border">
       <div className="flex items-center gap-4">
         <Disc3 size={24} className="text-[#D4AF37]" strokeWidth={2} />
         <div>
@@ -69,7 +69,7 @@ function Hero() {
   }, { scope: headRef });
 
   return (
-    <div ref={headRef} className="px-12 pt-20 pb-16 max-w-5xl">
+    <div ref={headRef} className="px-4 md:px-12 pt-12 md:pt-20 pb-12 md:pb-16 max-w-5xl">
       <p className="section-label hero-line mb-6">Personal Curation Engine</p>
       <h1 className="font-display font-bold hero-line tracking-tight text-text-primary mb-6"
         style={{ fontSize: 'clamp(3rem, 6vw, 5rem)', lineHeight: 1.05 }}>
