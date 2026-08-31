@@ -11,8 +11,13 @@ export const useStore = create(
       genres: [],
       foundations: [], 
       currentDeck: [],
-      recommendationPool: [], // 🔥 Save the extra cards here for when the user swipes!
+      recommendationPool: [],
       watchedList: [],
+      // Persistent like/skip history for smarter recommendations
+      likedMovies: [],
+      skippedMovies: [],
+      // Tracks which anchor index to use next (rotates through foundations)
+      anchorCursor: 0,
       
       setIdentity: (name) => set({ userName: name }),
       toggleLanguage: (lang) => set(state => ({
@@ -32,23 +37,46 @@ export const useStore = create(
       removeFoundation: (id) => set(state => ({
         foundations: state.foundations.filter(f => f.id !== id)
       })),
+
+      // Record a liked movie
+      likeMovie: (movie) => set(state => {
+        if (state.likedMovies.find(m => m.id === movie.id)) return state;
+        return { likedMovies: [...state.likedMovies, { ...movie, likedAt: Date.now() }] };
+      }),
+
+      // Record a skipped movie
+      skipMovie: (movie) => set(state => {
+        if (state.skippedMovies.find(m => m.id === movie.id)) return state;
+        return { skippedMovies: [...state.skippedMovies, { ...movie, skippedAt: Date.now() }] };
+      }),
       
+      // Smarter initDeck: rotates through anchor movies and excludes already-seen films
       initDeck: async () => {
         const state = get();
         const fIds = state.foundations.map(f => f.id);
         if (fIds.length === 0) return;
 
+        // Rotate through different anchors each time
+        const cursor = state.anchorCursor % fIds.length;
+        const targetAnchorId = fIds[cursor];
+
+        // Build exclusion set from already-seen movies
+        const seenIds = new Set([
+          ...state.likedMovies.map(m => m.id),
+          ...state.skippedMovies.map(m => m.id),
+          ...fIds,
+        ]);
+
         try {
-          // Send the REAL TMDB anchor id to the Python API
-          const targetAnchorId = fIds[0]; 
-          const response = await fetch(`${API_BASE_URL}/recommendations/1?anchor_id=${targetAnchorId}&k=20`);
+          const response = await fetch(`${API_BASE_URL}/recommendations/1?anchor_id=${targetAnchorId}&k=40`);
           
           if (!response.ok) throw new Error("API call failed");
           const recommendations = await response.json(); 
 
+          // Filter out already-seen movies
           let recommendedMovies = [];
           recommendations.forEach(rec => {
-            if (!fIds.includes(rec.id)) {
+            if (!seenIds.has(rec.id)) {
               recommendedMovies.push({
                 ...rec,
                 similarityScore: rec.score, 
@@ -59,7 +87,8 @@ export const useStore = create(
 
           set({ 
             currentDeck: recommendedMovies.slice(0, 10),
-            recommendationPool: recommendedMovies.slice(10)
+            recommendationPool: recommendedMovies.slice(10),
+            anchorCursor: cursor + 1,
           });
         } catch (error) {
           console.error("Failed to load AI recommendations.", error);
@@ -67,7 +96,6 @@ export const useStore = create(
       },
       
       discardMovie: (movie, type) => set(state => {
-        // 🔥 Pull the next movie off the top of our reserve pool!
         const nextMovie = state.recommendationPool.length > 0 ? state.recommendationPool[0] : null;
         const newDeck = state.currentDeck.filter(d => d.id !== movie.id);
         
@@ -76,11 +104,15 @@ export const useStore = create(
         return {
           watchedList: type === 'seen' ? [...state.watchedList, { movie, date: Date.now() }] : state.watchedList,
           currentDeck: newDeck,
-          recommendationPool: state.recommendationPool.slice(1) // Remove the drawn card
+          recommendationPool: state.recommendationPool.slice(1)
         };
       }),
       
-      resetProfile: () => set({ userName: '', languages: [], genres: [], foundations: [], currentDeck: [], recommendationPool: [], watchedList: [] })
+      resetProfile: () => set({ 
+        userName: '', languages: [], genres: [], foundations: [], 
+        currentDeck: [], recommendationPool: [], watchedList: [],
+        likedMovies: [], skippedMovies: [], anchorCursor: 0,
+      })
     }),
     {
       name: 'cinePulseProfile',
